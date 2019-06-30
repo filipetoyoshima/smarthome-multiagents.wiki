@@ -1,6 +1,3 @@
-
-## MODELANDO AGENTES
-
 Para a modelagem, consideramos o uso de agentes inteligentes, considerando os princípios de autonomia, cooperação e aprendizado. Basicamente existirão 6 agentes: Agente de sensores(reativos), saída elétrica (reativos), ar-condicionado(reativos), lâmpada (reativos), Luminosidade(proativo) e presença (proativa e reativa).
 
 ## Descrição
