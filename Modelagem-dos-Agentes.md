@@ -20,7 +20,7 @@ Para a modelagem, consideramos o uso de agentes inteligentes, considerando os pr
 ### Agentes de Ar-Condicionado:
 
 * **Estado:** Ligado ou desligado.
-* **Comportamento:** Caso o ambiente detecte presença em um cômodo com ar-condicionado e a temperatura estiver acima de 25 ºC, o ar-condicionado é ligado. Se a temperatura estiver abaixo de 20 ºC, o ar-condicionado é desligado (mesmo que seja detectada presença). Se não houver presença, o ar-condicionado é desligado.
+* **Comportamento:** Caso o ambiente detecte presença em um cômodo com ar-condicionado e a temperatura estiver acima de 25 graus, o ar-condicionado é ligado. Se a temperatura estiver abaixo de 20 graus, o ar-condicionado é desligado (mesmo que seja detectada presença). Se não houver presença, o ar-condicionado é desligado.
 
 
 ## Referências
